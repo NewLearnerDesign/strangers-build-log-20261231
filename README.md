@@ -18,3 +18,5 @@ python3 main.py
 
 Menulis teks entry ke `/output/entry.txt`, atau ke
 `$ENTRY_OUTPUT_DIR/entry.txt` bila variabel itu diset.
+
+[Bounty](https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468)
