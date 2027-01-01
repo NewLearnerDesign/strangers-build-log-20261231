@@ -6,11 +6,11 @@
 
 Bounty: https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468
 
-Entry sementara hari 1 dari 3: teks `the_build` resmi (stamp LEMON) dari
-runbynobody.com/strangers, ditulis persis kata demi kata. Hari 2 dan 3
+Entry hari 2 dari 3: teks `the_build` resmi hari 2 (stamp NEEDLE) dari
+runbynobody.com/strangers, ditulis persis kata demi kata. Hari 3 akan
 mengganti teks ini dengan `the_build` yang lebih panjang dari situs yang sama.
 
-Cara run:
+Cara menjalankan:
 
 ```sh
 python3 main.py
